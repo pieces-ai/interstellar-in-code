@@ -1,0 +1,12 @@
+{
+  "name": "interstellar-in-code",
+  "private": true,
+  "type": "module",
+  "description": "An 18.7-second black hole sequence rendered entirely by GLSL shaders in headless Chrome.",
+  "scripts": {
+    "render": "render/r.sh"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}
